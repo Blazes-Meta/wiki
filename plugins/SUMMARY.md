@@ -14,5 +14,4 @@
 * [Geyser & Floodgate](https://geysermc.org/wiki/)
 * [LuckPerms](https://luckperms.net/wiki/Home)
 * [TAB](https://github.com/NEZNAMY/TAB/wiki)
-* [Worldguard](plugins/worldguard.md)
 * [Server Optimization Guide](https://github.com/YouHaveTrouble/minecraft-optimization)
