@@ -2,20 +2,6 @@
 icon: house-blank
 cover: .gitbook/assets/do-something-im-really-good-at (1).png
 coverY: -40
-layout:
-  cover:
-    visible: true
-    size: full
-  title:
-    visible: true
-  description:
-    visible: false
-  tableOfContents:
-    visible: true
-  outline:
-    visible: false
-  pagination:
-    visible: true
 ---
 
 # Start
