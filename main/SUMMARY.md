@@ -10,3 +10,4 @@
 ## Group 1
 
 * [Dynmap Befehle](group-1/dynmap-befehle.md)
+* [Worldguard Befehle](group-1/worldguard-befehle.md)
